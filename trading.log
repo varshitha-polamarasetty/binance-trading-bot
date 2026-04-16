@@ -1,0 +1,48 @@
+2026-04-16 20:07:09,049 | INFO | REQUEST | BTCUSDT BUY MARKET qty=0.001 price=None
+2026-04-16 20:07:09,590 | ERROR | ERROR | APIError(code=-2014): API-key format invalid.
+2026-04-16 20:17:54,352 | INFO | REQUEST | BTCUSDT BUY MARKET qty=0.001 price=None
+2026-04-16 20:17:56,509 | ERROR | ERROR | APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-04-16 20:23:36,478 | INFO | REQUEST | BTCUSDT BUY MARKET qty=0.001 price=None
+2026-04-16 20:23:38,223 | ERROR | ERROR | APIError(code=0): Invalid JSON error message from Binance: <html>
+<head><title>403 Forbidden</title></head>
+<body>
+<center><h1>403 Forbidden</h1></center>
+</body>
+</html>
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+
+2026-04-16 20:28:56,195 | INFO | REQUEST | BTCUSDT BUY MARKET qty=0.001 price=None
+2026-04-16 20:28:56,769 | WARNING | API FAILED: APIError(code=0): Invalid JSON error message from Binance: <html>
+<head><title>403 Forbidden</title></head>
+<body>
+<center><h1>403 Forbidden</h1></center>
+</body>
+</html>
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+
+2026-04-16 20:28:56,770 | INFO | SIMULATED RESPONSE | {'orderId': 224238, 'status': 'FILLED', 'executedQty': '0.001', 'avgPrice': '65000', 'timestamp': '2026-04-16 20:28:56.770980'}
+2026-04-16 20:29:34,159 | INFO | REQUEST | BTCUSDT SELL LIMIT qty=0.001 price=60000
+2026-04-16 20:29:37,620 | WARNING | API FAILED: APIError(code=0): Invalid JSON error message from Binance: <html>
+<head><title>403 Forbidden</title></head>
+<body>
+<center><h1>403 Forbidden</h1></center>
+</body>
+</html>
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+
+2026-04-16 20:29:37,620 | INFO | SIMULATED RESPONSE | {'orderId': 333186, 'status': 'NEW', 'executedQty': '0', 'avgPrice': '60000', 'timestamp': '2026-04-16 20:29:37.620927'}
